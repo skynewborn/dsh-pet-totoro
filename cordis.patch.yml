@@ -1,0 +1,7 @@
+# Bundle patch layer for the Totoro desktop pet. The row loads lib/index.js as
+# the host half (which serves the spritesheet and persisted pet config over the
+# web server); the `dsh.client` declaration in package.json makes the Web app
+# load lib/client.js as the browser half that renders the pet.
+- insert:
+    - id: dsh-pet-totoro
+      name: dsh-pet-totoro

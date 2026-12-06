@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Totoro 桌宠",
+    "description": "把 Codex 的 Totoro 桌宠放进 DeepSeek Harness：随 Agent 工作状态做动作，可拖动、可缩放。"
+  },
+  "settings": {
+    "title": "桌宠",
+    "heading": "Totoro 桌宠",
+    "description": "把一只 Totoro 放在界面上，跟随 Agent 的工作状态做动作。",
+    "visible": "显示桌宠",
+    "visibleHint": "关闭后桌宠隐藏，位置和大小仍会保留。",
+    "size": "大小",
+    "sizeHint": "像素宽度，范围 64–224。",
+    "position": "位置",
+    "positionHint": "拖动桌宠即可移动，位置会随配置保存。",
+    "reset": "回到右下角",
+    "resetDone": "已重置位置",
+    "loading": "正在加载桌宠…",
+    "error": "桌宠资源加载失败：{message}",
+    "saveError": "配置保存失败：{message}"
+  },
+  "status": {
+    "idle": "待机中",
+    "running": "正在工作",
+    "waiting": "等待你处理",
+    "review": "已完成，待你查看"
+  },
+  "poem": {
+    "updated": "更新于 {time}",
+    "updatedUnknown": "更新时间未知",
+    "refresh": "获取最新诗词"
+  }
+}

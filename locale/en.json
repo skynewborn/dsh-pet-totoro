@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Totoro pet",
+    "description": "Brings the Codex Totoro pet into DeepSeek Harness: it animates with your agent's activity and can be dragged and resized."
+  },
+  "settings": {
+    "title": "Pet",
+    "heading": "Totoro desktop pet",
+    "description": "Keeps a Totoro on screen and animates it with your agent activity.",
+    "visible": "Show the pet",
+    "visibleHint": "Hiding keeps its saved size and position.",
+    "size": "Size",
+    "sizeHint": "Pixel width, 64–224.",
+    "position": "Position",
+    "positionHint": "Drag the pet to move it; the position is saved with your config.",
+    "reset": "Reset to bottom right",
+    "resetDone": "Position reset",
+    "loading": "Loading the pet…",
+    "error": "Could not load the pet asset: {message}",
+    "saveError": "Could not save the config: {message}"
+  },
+  "status": {
+    "idle": "Idle",
+    "running": "Working",
+    "waiting": "Waiting for you",
+    "review": "Finished, ready to review"
+  },
+  "poem": {
+    "updated": "Updated {time}",
+    "updatedUnknown": "Update time unknown",
+    "refresh": "Fetch the latest poem"
+  }
+}
