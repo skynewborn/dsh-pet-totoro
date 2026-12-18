@@ -30,7 +30,8 @@
       "platform": "web",
       "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-layout"
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-session-status"
       ],
       "external": [
         "@deepseek-ai/dsh-client-ui-primitives"
@@ -38,6 +39,7 @@
     }
   },
   "engines": {
-    "node": ">=22.19.0"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.4"
   }
 }

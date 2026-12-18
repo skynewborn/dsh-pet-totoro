@@ -8,9 +8,9 @@ Totoro pet plugin for the DeepSeek Harness Web GUI. Two halves in one bundle:
 - **Every `ctx` service read must be declared in `inject`.** The context proxy
   throws on an undeclared service, and a throw inside `apply` takes *both* slot
   entries down with it. `lib/client.js` exports `inject: ['slots', 'uiSession',
-  'sessions', 'workspaces', 'locale']`; `lib/index.js` exports
-  `inject: ['webServer']`. Module-table requires (React, host primitives) are
-  not ctx services — they go through `factory(require)` and
+  'uiSession.sessionStatus', 'sessions', 'workspaces', 'locale']`;
+  `lib/index.js` exports `inject: ['webServer']`. Module-table requires (React,
+  host primitives) are not ctx services — they go through `factory(require)` and
   `dsh.client.external`, never through `inject`.
 - **Do not `Math.random()` during render.** Both walks drive their motion from
   timers inside `useWorkWalk` / `useIdleQuirks`; render must stay a pure

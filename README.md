@@ -22,10 +22,11 @@ daily poem while idle.
 
   An unread completion only drives the `review` pose when its session is a
   real, visible sidebar row. Status rows the sidebar never renders — subagent
-  sessions (folded into a counter on their parent row), ids the session list
-  has already dropped, and archived sessions — are ignored, because viewing a
-  session can never clear their flag and the pet would sit in `review`
-  forever.
+  sessions (folded into a counter on their parent row), side conversations,
+  ids the session list has already dropped, and archived sessions — are
+  ignored, because viewing one of those rows can never clear its flag and the
+  pet would sit in `review` forever. Both the 0.3 archive array and older
+  `Set`-shaped snapshots are accepted.
 
   While the session is `running` the pet paces with real displacement: it
   walks one leg of 1.5–3.5 sprite widths, turns around behind a 400 ms `idle`
@@ -206,7 +207,18 @@ The host half registers one prefix route, `/dsh-pet-totoro`:
 - `POST /dsh-pet-totoro/api/config` — persist config; same-origin only, and it
   requires the `x-dsh-pet-totoro: 1` header plus a JSON content type
 
-Requests are accepted only from `localhost`, `127.0.0.1`, or `[::1]`.
+Requests are accepted only from `localhost`, `127.0.0.1`, or `[::1]`. Routes
+use the 0.3 web server's default required authentication, so an unauthenticated
+`curl` receives `401`; the Web GUI's same-origin requests use its existing
+session cookie. They are deliberately not anonymous routes.
+
+## Requirements
+
+For DSH 0.3, `engines.dsh` is `^0.3.0-rc.4` (including later stable 0.3.x
+releases), and `engines.node` follows the harness runtime baseline:
+`^24.22.3 || >=26.13.1`. The packaged Desktop app supplies a compatible Node
+runtime. The Client also declares the session-status package in `dsh.client.inject`
+and injects its independent `uiSession.sessionStatus` service.
 
 ## State
 
