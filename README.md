@@ -9,7 +9,7 @@ daily poem while idle.
 
 - **Floats above the shell.** The pet is one `shell.overlay` entry, so it stays
   visible across sessions and panels instead of living inside one chat view.
-- **Follows real agent state.** It reads the Client's `uiSession.sessionStatus`
+- **Follows real agent state.** It reads the Client's `uiSession:sessionStatus`
   stream — filtered to sessions the sidebar can actually show — and picks a
   pose from states the harness publishes:
 
@@ -214,11 +214,11 @@ session cookie. They are deliberately not anonymous routes.
 
 ## Requirements
 
-For DSH 0.3, `engines.dsh` is `^0.3.0-rc.4` (including later stable 0.3.x
-releases), and `engines.node` follows the harness runtime baseline:
+For DSH 0.4, `engines.dsh` is `^0.4.0-rc.2` (including later 0.4.x releases),
+and `engines.node` follows the harness runtime baseline:
 `^24.22.3 || >=26.13.1`. The packaged Desktop app supplies a compatible Node
 runtime. The Client also declares the session-status package in `dsh.client.inject`
-and injects its independent `uiSession.sessionStatus` service.
+and injects its independent `uiSession:sessionStatus` service.
 
 ## State
 
